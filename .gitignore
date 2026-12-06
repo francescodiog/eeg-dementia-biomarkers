@@ -1,0 +1,6 @@
+data/
+results/*.npy
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc

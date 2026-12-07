@@ -39,3 +39,16 @@ def build_models():
             n_estimators=300, class_weight="balanced_subsample", random_state=0
         ),
     }
+
+def load_feature_sets():
+    """Merged feature table and the three feature sets compared in the project."""
+    spectral, spectral_cols = load_features()
+    aperiodic = pd.read_csv(RESULTS / "features_aperiodic.csv")
+    aperiodic_cols = [c for c in aperiodic.columns if c not in ("participant_id", "group")]
+    df = spectral.merge(aperiodic.drop(columns="group"), on="participant_id")
+    sets = {
+        "band powers (baseline)": spectral_cols,
+        "aperiodic + alpha": aperiodic_cols,
+        "combined": spectral_cols + aperiodic_cols,
+    }
+    return df, sets

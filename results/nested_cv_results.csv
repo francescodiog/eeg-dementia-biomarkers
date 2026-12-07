@@ -1,0 +1,13 @@
+task,feature_set,n_subjects,bal_acc,bal_acc_std_over_repeats,auc
+AD vs CN,band powers (baseline),65,0.794,0.024,0.852
+AD vs CN,aperiodic + alpha,65,0.771,0.019,0.833
+AD vs CN,combined,65,0.791,0.035,0.872
+FTD vs CN,band powers (baseline),52,0.737,0.047,0.802
+FTD vs CN,aperiodic + alpha,52,0.629,0.059,0.701
+FTD vs CN,combined,52,0.676,0.033,0.733
+AD vs FTD,band powers (baseline),59,0.634,0.035,0.644
+AD vs FTD,aperiodic + alpha,59,0.599,0.027,0.655
+AD vs FTD,combined,59,0.604,0.045,0.629
+AD vs FTD vs CN,band powers (baseline),88,0.552,0.035,0.732
+AD vs FTD vs CN,aperiodic + alpha,88,0.518,0.024,0.714
+AD vs FTD vs CN,combined,88,0.523,0.049,0.704

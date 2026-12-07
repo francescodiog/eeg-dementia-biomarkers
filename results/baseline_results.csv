@@ -1,0 +1,13 @@
+task,model,n_subjects,bal_acc_mean,bal_acc_std,auc_mean,auc_std
+AD vs CN,chance,65,0.5,0.0,0.5,0.0
+AD vs CN,logreg,65,0.769,0.11,0.847,0.11
+AD vs CN,random_forest,65,0.725,0.118,0.837,0.108
+FTD vs CN,chance,52,0.5,0.0,0.5,0.0
+FTD vs CN,logreg,52,0.707,0.157,0.777,0.155
+FTD vs CN,random_forest,52,0.68,0.142,0.77,0.149
+AD vs FTD,chance,59,0.5,0.0,0.5,0.0
+AD vs FTD,logreg,59,0.651,0.127,0.705,0.164
+AD vs FTD,random_forest,59,0.548,0.121,0.57,0.166
+AD vs FTD vs CN,chance,88,0.333,0.0,0.5,0.0
+AD vs FTD vs CN,logreg,88,0.525,0.122,0.714,0.098
+AD vs FTD vs CN,random_forest,88,0.544,0.094,0.703,0.086

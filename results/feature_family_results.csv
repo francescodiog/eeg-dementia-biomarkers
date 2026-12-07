@@ -1,0 +1,33 @@
+task,family,n_features,bal_acc,auc
+AD vs CN,delta,19,0.777,0.877
+AD vs CN,theta,19,0.73,0.797
+AD vs CN,alpha,19,0.754,0.84
+AD vs CN,beta,19,0.757,0.834
+AD vs CN,gamma,19,0.543,0.591
+AD vs CN,theta/alpha ratio,19,0.778,0.85
+AD vs CN,spectral entropy,19,0.754,0.864
+AD vs CN,beta + gamma,38,0.755,0.822
+FTD vs CN,delta,19,0.699,0.773
+FTD vs CN,theta,19,0.505,0.473
+FTD vs CN,alpha,19,0.666,0.767
+FTD vs CN,beta,19,0.728,0.797
+FTD vs CN,gamma,19,0.613,0.652
+FTD vs CN,theta/alpha ratio,19,0.682,0.773
+FTD vs CN,spectral entropy,19,0.747,0.815
+FTD vs CN,beta + gamma,38,0.795,0.828
+AD vs FTD,delta,19,0.515,0.52
+AD vs FTD,theta,19,0.643,0.737
+AD vs FTD,alpha,19,0.509,0.519
+AD vs FTD,beta,19,0.535,0.525
+AD vs FTD,gamma,19,0.563,0.577
+AD vs FTD,theta/alpha ratio,19,0.52,0.489
+AD vs FTD,spectral entropy,19,0.538,0.549
+AD vs FTD,beta + gamma,38,0.522,0.532
+AD vs FTD vs CN,delta,19,0.525,0.701
+AD vs FTD vs CN,theta,19,0.464,0.649
+AD vs FTD vs CN,alpha,19,0.475,0.691
+AD vs FTD vs CN,beta,19,0.524,0.715
+AD vs FTD vs CN,gamma,19,0.398,0.587
+AD vs FTD vs CN,theta/alpha ratio,19,0.469,0.673
+AD vs FTD vs CN,spectral entropy,19,0.531,0.724
+AD vs FTD vs CN,beta + gamma,38,0.551,0.716

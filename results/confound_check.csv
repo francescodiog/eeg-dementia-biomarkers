@@ -1,0 +1,5 @@
+task,age_bal_acc,age+sex_bal_acc,age_p,sex_p
+AD vs CN,0.483,0.611,0.383,0.039
+FTD vs CN,0.585,0.579,0.069,1.0
+AD vs FTD,0.554,0.595,0.342,0.07
+AD vs FTD vs CN,0.357,0.43,,

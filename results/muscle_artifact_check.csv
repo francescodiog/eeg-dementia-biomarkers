@@ -1,0 +1,25 @@
+task,analysis,channels,n_features,bal_acc,auc
+AD vs CN,beta + gamma,all,38,0.755,0.822
+AD vs CN,beta + gamma,central,22,0.753,0.826
+AD vs CN,beta + gamma,peripheral,16,0.754,0.818
+AD vs CN,all band-power features,all,133,0.769,0.847
+AD vs CN,all band-power features,central,77,0.765,0.857
+AD vs CN,all band-power features,peripheral,56,0.774,0.868
+FTD vs CN,beta + gamma,all,38,0.795,0.828
+FTD vs CN,beta + gamma,central,22,0.841,0.858
+FTD vs CN,beta + gamma,peripheral,16,0.728,0.778
+FTD vs CN,all band-power features,all,133,0.707,0.777
+FTD vs CN,all band-power features,central,77,0.752,0.805
+FTD vs CN,all band-power features,peripheral,56,0.742,0.815
+AD vs FTD,beta + gamma,all,38,0.522,0.532
+AD vs FTD,beta + gamma,central,22,0.454,0.442
+AD vs FTD,beta + gamma,peripheral,16,0.575,0.579
+AD vs FTD,all band-power features,all,133,0.651,0.705
+AD vs FTD,all band-power features,central,77,0.488,0.531
+AD vs FTD,all band-power features,peripheral,56,0.665,0.695
+AD vs FTD vs CN,beta + gamma,all,38,0.551,0.716
+AD vs FTD vs CN,beta + gamma,central,22,0.501,0.694
+AD vs FTD vs CN,beta + gamma,peripheral,16,0.528,0.696
+AD vs FTD vs CN,all band-power features,all,133,0.525,0.714
+AD vs FTD vs CN,all band-power features,central,77,0.516,0.705
+AD vs FTD vs CN,all band-power features,peripheral,56,0.562,0.745

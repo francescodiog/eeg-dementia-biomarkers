@@ -1,0 +1,17 @@
+task,analysis,n_subjects,bal_acc,bal_acc_std
+AD vs CN,age+sex only,65,0.611,0.113
+AD vs CN,EEG only,65,0.769,0.11
+AD vs CN,EEG + age + sex,65,0.735,0.124
+AD vs CN,"EEG only, sex-balanced subsamples",46,0.739,0.038
+FTD vs CN,age+sex only,52,0.579,0.135
+FTD vs CN,EEG only,52,0.707,0.157
+FTD vs CN,EEG + age + sex,52,0.713,0.148
+FTD vs CN,"EEG only, sex-balanced subsamples",46,0.685,0.053
+AD vs FTD,age+sex only,59,0.595,0.125
+AD vs FTD,EEG only,59,0.651,0.127
+AD vs FTD,EEG + age + sex,59,0.635,0.149
+AD vs FTD,"EEG only, sex-balanced subsamples",42,0.573,0.058
+AD vs FTD vs CN,age+sex only,88,0.43,0.114
+AD vs FTD vs CN,EEG only,88,0.525,0.122
+AD vs FTD vs CN,EEG + age + sex,88,0.535,0.119
+AD vs FTD vs CN,"EEG only, sex-balanced subsamples",63,0.509,0.037

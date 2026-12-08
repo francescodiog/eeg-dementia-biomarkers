@@ -1,0 +1,10 @@
+mne
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyter
+openneuro-py
+pytest
